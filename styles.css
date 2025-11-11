@@ -1,0 +1,38 @@
+/* External-CSS */
+
+/* 
+CSS Selector
+CSS Declaration
+CSS Rule
+  property:value;
+ */
+
+header {
+  color: green;
+  background-color: red;
+  display: flex;
+  justify-content: space-between;
+}
+
+nav {
+  background-color: yellow;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navLink {
+  color: orange;
+  /* Longhand */
+  border-width: 5px;
+  border-style: solid;
+  border-color: black;
+  /* Shorthand */
+  border: 5px solid black;
+  padding: 10px;
+  margin: 10px;
+}
+
+section {
+  height: 100vh;
+}
